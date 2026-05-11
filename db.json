@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "fullName": "shifa",
+      "email": "shifay725@gmail.com",
+      "password": "QUJjZEBAMTE=",
+      "createdAt": "2026-05-04T08:46:06.692Z",
+      "id": "04R7jF9FbGA"
+    },
+    {
+      "fullName": "shifa",
+      "email": "shifa111@gmail.com",
+      "password": "MTExMXNoaWZhISE=",
+      "createdAt": "2026-05-04T08:48:58.089Z",
+      "id": "oyHoYK9uv4s"
+    },
+    {
+      "fullName": "shifa",
+      "email": "shifayasmin23@gmail.com",
+      "password": "c2hpZmF5YXNtaW4xMUBA",
+      "createdAt": "2026-05-04T09:35:52.564Z",
+      "id": "kW8XjLK6uw4"
+    },
+    {
+      "fullName": "sanafath",
+      "email": "yasmin23@gmail.com",
+      "password": "c2FmYXNoaWZhQEAxMQ==",
+      "createdAt": "2026-05-10T16:09:13.202Z",
+      "id": "_PSy7jii-JE"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
